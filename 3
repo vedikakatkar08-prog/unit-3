@@ -1,0 +1,28 @@
+# Program to add two matrices entered by the user
+# Function to display a matrix
+def display_matrix(matrix):
+   for row in matrix:
+       print(" ".join(map(str, row)))
+# Input dimensions of the matrices
+rows = int(input("Enter the number of rows: "))
+cols = int(input("Enter the number of columns: "))
+# Initialize matrices
+matrix1 = []
+matrix2 = []
+print("\nEnter elements of the first matrix:")
+for i in range(rows):
+   row = list(map(int, input(f"Row {i + 1}: ").split()))
+   matrix1.append(row)
+print("\nEnter elements of the second matrix:")
+for i in range(rows):
+   row = list(map(int, input(f"Row {i + 1}: ").split()))
+   matrix2.append(row)
+# Add the two matrices
+result_matrix = [[matrix1[i][j] + matrix2[i][j] for j in range(cols)] for i in range(rows)]
+# Display the matrices and their sum
+print("\nFirst Matrix:")
+display_matrix(matrix1)
+print("\nSecond Matrix:")
+display_matrix(matrix2)
+print("\nResultant Matrix (Sum):")
+display_matrix(result_matrix)
