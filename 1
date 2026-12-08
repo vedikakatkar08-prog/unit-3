@@ -1,0 +1,33 @@
+#include <stdio.h>
+
+int main() {
+    char character_input;
+    int integer_input;
+    float float_input;
+    double double_input;
+
+    // Accepting and printing a character
+    printf("Enter a character: ");
+    scanf("%c", &character_input);
+    printf("You entered the character: %c\n", character_input);
+
+    // Clear the input buffer after reading a character to prevent issues with subsequent scanf calls
+    while (getchar() != '\n'); 
+
+    // Accepting and printing an integer
+    printf("Enter an integer: ");
+    scanf("%d", &integer_input);
+    printf("You entered the integer: %d\n", integer_input);
+
+    // Accepting and printing a floating-point number (float)
+    printf("Enter a floating-point number (float): ");
+    scanf("%f", &float_input);
+    printf("You entered the float: %f\n", float_input);
+
+    // Accepting and printing a double-precision floating-point number (double)
+    printf("Enter a double-precision floating-point number (double): ");
+    scanf("%lf", &double_input);
+    printf("You entered the double: %lf\n", double_input);
+
+    return 0;
+}
